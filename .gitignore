@@ -1,0 +1,18 @@
+# Build output and generated binaries
+build/
+dist/
+
+# Compiled object files and logs
+*.obj
+*.o
+*.a
+*.exe
+*.dll
+*.pdb
+*.log
+
+# IDE / Editor folders
+.vs/
+.vscode/
+.cache/
+compile_commands.json
